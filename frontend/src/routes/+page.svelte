@@ -4,7 +4,8 @@
 	import { privacyPrefs } from '$lib/stores/privacy';
 	import { entriesApi, type EntryListItem } from '$lib/api/entries';
 	import EntryCard from '$lib/components/EntryCard.svelte';
-	import NihoTaniwha from '$lib/components/NihoTaniwha.svelte';
+	import HeiTiki from '$lib/components/HeiTiki.svelte';
+	import StitchCorners from '$lib/components/StitchCorners.svelte';
 	import ArrowRightIcon from '$lib/icons/ArrowRightIcon.svelte';
 
 	let recentEntries = $state<EntryListItem[]>([]);
@@ -24,6 +25,7 @@
 </script>
 
 <div class="home">
+	<StitchCorners variant="home" />
 	<!-- Hero Section -->
 	<section class="hero reading-column">
 		<!-- Title, summary and buttons read as one block; the motif spans its height -->
@@ -51,7 +53,7 @@
 		</div>
 		<div class="hero__motif">
 			<div class="hero__motif-art">
-				<NihoTaniwha />
+				<HeiTiki />
 			</div>
 		</div>
 	</section>
@@ -138,7 +140,15 @@
 
 <style lang="scss">
 	.home {
+		position: relative;
+		isolation: isolate;
 		min-height: 100vh;
+	}
+
+	/* Content sits above the decorative stitches */
+	.home > section {
+		position: relative;
+		z-index: 1;
 	}
 
 	.hero {
@@ -186,7 +196,7 @@
 		bottom: var(--space-sm);
 		left: 50%;
 		transform: translateX(-50%);
-		aspect-ratio: 1825 / 944;
+		aspect-ratio: 33 / 32;
 		max-width: 100%;
 	}
 

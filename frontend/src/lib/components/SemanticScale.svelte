@@ -80,14 +80,15 @@
 			font-size: var(--font-size-sm);
 			flex: 0 0 80px;
 		}
+	}
 
-		&--left {
-			text-align: right;
-		}
+	/* Flat selectors: Svelte styles aren't run through Sass, so &--left wouldn't compile */
+	.semantic-scale__label--left {
+		text-align: right;
+	}
 
-		&--right {
-			text-align: left;
-		}
+	.semantic-scale__label--right {
+		text-align: left;
 	}
 
 	.semantic-scale__options {

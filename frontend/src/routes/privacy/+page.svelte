@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { isAuthenticated } from '$lib/stores/auth';
 
-	const LAST_UPDATED = '23 November 2026';
+	const LAST_UPDATED = '25 November 2026';
 	const CONTACT = 'hauorajournal@gmail.com';
 </script>
 
@@ -65,6 +65,10 @@
 			<li><strong>csrftoken</strong> protects your account from forged requests by other websites.</li>
 		</ul>
 		<p>There are no tracking, advertising, or third-party cookies.</p>
+		<p>
+			Your display choices for entry tiles (see below) are saved in your browser's own storage
+			on that device. They never leave your device and aren't sent to us.
+		</p>
 	</section>
 
 	<section>
@@ -100,7 +104,37 @@
 		</p>
 		<p>
 			Your entries aren't sent to AI services or used to train AI. If AI features are ever
-			added, they'll be optional and this policy will be updated before they launch.
+			added, they'll be a separate permission that's off until you turn it on. Showing your
+			journal on screen never counts as permission for AI to read it. This policy will be
+			updated, and you'll be emailed, before any such feature launches.
+		</p>
+	</section>
+
+	<section>
+		<h2>Privacy on screen</h2>
+		<p>
+			Your wellbeing is glanceable. Your personal reflections are intentional to access. So
+			that someone looking over your shoulder can't read your journal:
+		</p>
+		<ul>
+			<li>
+				<strong>Entry tiles</strong> on Home and Entries show the date, your day rating and
+				your hauora indicators, but your written reflection stays hidden until you tap the eye
+				on that tile.
+			</li>
+			<li>
+				<strong>The entry page</strong> keeps your reflection hidden until you choose
+				<em>Show reflection</em>, and hides it again when you leave.
+			</li>
+			<li>
+				<strong>Lists of entries</strong> sent from our server to your device don't include your
+				written reflections at all, unless you've turned previews on.
+			</li>
+		</ul>
+		<p>
+			You can change what tiles show on your <a href="/app/account">Account</a> page: turn
+			journal previews on (they're off by default) or hide the hauora indicators. These
+			settings apply only to the device you set them on.
 		</p>
 	</section>
 
