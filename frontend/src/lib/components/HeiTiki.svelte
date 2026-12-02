@@ -37,4 +37,15 @@
 	.tiki__blob {
 		stroke: color-mix(in srgb, var(--color-stitch) 40%, var(--color-bg));
 	}
+
+	/* At phone size the art is smaller, so the lines thin to match (same 2:4 ratio) */
+	@media (max-width: 767px) {
+		.tiki path {
+			stroke-width: 6;
+		}
+
+		.tiki .tiki__blob {
+			stroke-width: 12;
+		}
+	}
 </style>
