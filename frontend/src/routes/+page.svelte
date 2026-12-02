@@ -246,8 +246,9 @@
 	.divider {
 		--reading-max: 900px;
 		padding-block: var(--space-sm);
-		color: var(--color-stitch);
-		/* Same fade as the hei-tiki so the band supports the hero rather than competing */
+		/* The hei-tiki blob's lighter tint, with the same fade, so the band
+		   matches the blob rather than the darker figure lines */
+		color: color-mix(in srgb, var(--color-stitch) 40%, var(--color-bg));
 		opacity: 0.6;
 	}
 

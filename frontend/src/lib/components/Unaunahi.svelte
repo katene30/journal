@@ -1,7 +1,7 @@
 <!--
 	Unaunahi (fish scale) band, used as the divider on Home.
 	Artwork: unaunahi.svg, inlined so the colour comes from CSS (currentColor).
-	It fills the available width. On narrow screens a minimum height keeps the
+	Colour comes from the parent (currentColor). It fills the available width. On narrow screens a minimum height keeps the
 	scales legible, and the repeating band is cropped evenly at both sides (slice)
 	rather than shrunk.
 -->
@@ -56,6 +56,5 @@
 		height: auto;
 		aspect-ratio: 812 / 28;
 		min-height: 1.25rem;
-		color: var(--color-stitch);
 	}
 </style>
