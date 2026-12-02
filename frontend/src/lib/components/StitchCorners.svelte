@@ -284,13 +284,13 @@
 	.stitches__tl {
 		top: var(--space-sm);
 		left: var(--space-sm);
-		width: clamp(110px, 18vw, 260px);
+		width: clamp(80px, 12.5vw, 180px);
 	}
 
 	.stitches__br {
 		right: var(--space-sm);
 		bottom: var(--space-sm);
-		width: clamp(143px, 23.5vw, 340px);
+		width: clamp(104px, 16.5vw, 235px);
 	}
 
 	/* Home art is larger (799x1028 and 1113x1120); kept to a similar visual weight */
